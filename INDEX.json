@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e299-trust-boundary-2026-11-25",
+  "seal": "OMEGA-000000261",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T17:14:59Z",
+  "sealed_merkle_root": "7468ad8dabe1674b1e0f80b317c61ee61b03c2cc95e03c387fed97e6fb4a574d",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

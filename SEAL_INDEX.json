@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e299-trust-boundary-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e299-trust-boundary-2026-11-25/",
+   "decision_id": "fd_01635917698e441d9f6cdbd8",
+   "ip_flagged": 0,
+   "merkle_root": "7468ad8dabe1674b1e0f80b317c61ee61b03c2cc95e03c387fed97e6fb4a574d",
+   "seal_label": "OMEGA-000000261",
+   "seal_number": 261,
+   "sealed_at": "2026-11-25T17:14:59Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e299_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e299.verify.v1\", \"checks\": 126, \"passed\": 126, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
